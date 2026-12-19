@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Première générale – Bac de français et de maths</title>
+<title>RAFA Z. – Your game. Your rules. Your future.</title>
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=5">
 <script>
 (function(){var H='55156ddf5abddfe04ef98c3ac065d537986ca4dc1358c2bccc337ebbd84e0798',K='pg_gate';
 function h(c){return crypto.subtle.digest('SHA-256',new TextEncoder().encode('premiere-acces|'+String(c).trim().toLowerCase())).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')})}
 try{if(localStorage.getItem(K)===H){document.documentElement.classList.remove('locked');return}}catch(e){}
 document.addEventListener('DOMContentLoaded',function(){var g=document.createElement('div');g.id='gate';
-g.innerHTML='<form><div style="font-size:44px">📚</div><h1 style="margin:.2em 0">Première générale</h1><p style="color:#5b6575;margin:0">Bac de français et de mathématiques.<br>Saisis le <b>code d’accès</b>.</p><input id="gcode" type="password" autocomplete="off" autocapitalize="off" placeholder="Code d’accès" required><button type="submit" style="width:100%;justify-content:center">Entrer</button><div class="err"></div></form>';
+g.innerHTML='<form><div style="font-size:44px">📚</div><h1 style="margin:.2em 0">RAFA Z.</h1><p style="color:#b8892b;font-style:italic;margin:0 0 6px">Your game. Your rules. Your future.</p><p style="color:#5b6575;margin:0">Bac de français, maths, langues et orientation.<br>Saisis le <b>code d’accès</b>.</p><input id="gcode" type="password" autocomplete="off" autocapitalize="off" placeholder="Code d’accès" required><button type="submit" style="width:100%;justify-content:center">Entrer</button><div class="err"></div></form>';
 document.body.appendChild(g);var f=g.querySelector('form'),i=g.querySelector('#gcode');i.focus();
 f.onsubmit=function(e){e.preventDefault();h(i.value).then(function(v){if(v===H){try{localStorage.setItem(K,H);localStorage.setItem('pg_code',JSON.stringify(i.value.trim()))}catch(e){}g.remove();document.documentElement.classList.remove('locked')}else{g.querySelector('.err').textContent='Code incorrect.';i.select()}})}})})();
 </script>
@@ -20,10 +20,10 @@ f.onsubmit=function(e){e.preventDefault();h(i.value).then(function(v){if(v===H){
 <body>
 <header class="top">
  <div class="bar">
-  <a class="logo" href="#/">📚 Première <span>générale</span></a>
+  <a class="logo" href="#/"><span class="lname">RAFA <span>Z.</span></span><span class="slogan">Your game. Your rules. Your future.</span></a>
   <button class="burger" aria-label="Menu">☰</button>
   <nav class="main">
-   <a href="#/" data-sp="">Accueil</a><a href="#/fr" data-sp="fr">Français</a><a href="#/maths" data-sp="ma">Mathématiques</a><a href="#/orient" data-sp="or">Orientation</a><a href="#/quiz" data-sp="ou">Quiz & outils</a>
+   <a href="#/" data-sp="">Accueil</a><a href="#/fr" data-sp="fr">Français</a><a href="#/maths" data-sp="ma">Mathématiques</a><a href="#/orient" data-sp="or">Orientation</a><a href="#/lang" data-sp="la">Langues</a><a href="#/quiz" data-sp="ou">Quiz & outils</a>
   </nav>
   <div class="clock" id="clock"></div>
  </div>
@@ -35,17 +35,19 @@ f.onsubmit=function(e){e.preventDefault();h(i.value).then(function(v){if(v===H){
 </header>
 <main id="app"></main>
 <footer>Site de révision pour l’élève de première générale · Épreuves anticipées de français et de mathématiques · session 2027<br>Sujets officiels : ministère de l’Éducation nationale. Cours, activités et corrigés guidés rédigés pour ce site.</footer>
-<script src="lib/jspdf.umd.min.js?v=4"></script>
-<script src="lib/jspdf.plugin.autotable.min.js?v=4"></script>
-<script src="data/fr_seq.js?v=4"></script>
-<script src="data/fr_fiches.js?v=4"></script>
-<script src="data/bac_fr.js?v=4"></script>
-<script src="data/maths.js?v=4"></script>
-<script src="data/bac_maths.js?v=4"></script>
-<script src="data/bac_maths_spe.js?v=4"></script>
-<script src="data/methodes_ex.js?v=4"></script>
-<script src="data/orientation.js?v=4"></script>
-<script src="data/orientation2.js?v=4"></script>
-<script src="assets/app.js?v=4"></script>
+<script src="lib/jspdf.umd.min.js?v=5"></script>
+<script src="lib/jspdf.plugin.autotable.min.js?v=5"></script>
+<script src="data/fr_seq.js?v=5"></script>
+<script src="data/fr_fiches.js?v=5"></script>
+<script src="data/bac_fr.js?v=5"></script>
+<script src="data/maths.js?v=5"></script>
+<script src="data/bac_maths.js?v=5"></script>
+<script src="data/bac_maths_spe.js?v=5"></script>
+<script src="data/methodes_ex.js?v=5"></script>
+<script src="data/orientation.js?v=5"></script>
+<script src="data/orientation2.js?v=5"></script>
+<script src="data/lang_en.js?v=5"></script>
+<script src="data/lang_es.js?v=5"></script>
+<script src="assets/app.js?v=5"></script>
 </body>
 </html>
