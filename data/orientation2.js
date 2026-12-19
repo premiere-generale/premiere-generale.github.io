@@ -67,5 +67,6 @@ m('urbaniste','Urbaniste','Territoires','hors',[],['V','H'],'ville','Il imagine 
 window.METIERS.forEach(x=>{x.cat=x.cat||'spe'});
 window.METIERS.push(...L);
 /* catégories de formations et couleurs des schémas */
-window.ETAPES={bac:['Baccalauréat','#5d6d7e'],court:['BTS / BUT / DEUST','#17a589'],univ:['Université (licence, master, doctorat)','#2e86c1'],sante:['Santé (PASS, L.AS, études médicales et paramédicales)','#c0392b'],prepa:['Classe préparatoire','#7d3c98'],ecole:['École / institut spécialisé','#d68910'],concours:['Concours','#b7950b'],pro:['Expérience / alternance','#a04000'],metier:['Métier','#1e8449']};
+window.ETAPES={bac:['Baccalauréat','#455a64','🎓'],court:['BTS / BUT / DEUST','#ef6c00','🛠️'],univ:['Université (licence, master, doctorat)','#1e66c9','🏛️'],sante:['Santé (PASS, L.AS, études médicales et paramédicales)','#d32f2f','🩺'],prepa:['Classe préparatoire','#7b1fa2','📐'],ecole:['École / institut spécialisé','#c2185b','🏫'],concours:['Concours','#9e7c0c','📝'],pro:['Expérience / alternance','#5d4037','💼'],metier:['Métier','#0d1b3e','⭐']};
+window.ETAPIMG={bac:'1541339907198-e08756dedf3f',court:'1580582932707-520aed937b7b',univ:'1481627834876-b7833e8f5570',sante:'1576091160550-2173dba999ef',prepa:'1453733190371-0a9bedd82893',ecole:'1522202176988-66273c2fd55f',concours:'1550592704-6c76defa9985',pro:'1521737604893-d14cc237f11d'};
 })();
