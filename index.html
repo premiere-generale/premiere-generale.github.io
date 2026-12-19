@@ -23,9 +23,7 @@ f.onsubmit=function(e){e.preventDefault();h(i.value).then(function(v){if(v===H){
   <a class="logo" href="#/">📚 Première <span>générale</span></a>
   <button class="burger" aria-label="Menu">☰</button>
   <nav class="main">
-   <a href="#/fr/cours">Cours de français</a><a href="#/fr/activites">Activités</a><a href="#/fr/bac">Bac de français</a>
-   <a href="#/maths/2de">Maths 2de</a><a href="#/maths/1re">Maths 1re</a><a href="#/bacm">Bac de maths</a>
-   <a href="#/quiz">Quiz</a><a href="#/pdf">PDF</a>
+   <a href="#/" data-sp="">Accueil</a><a href="#/fr" data-sp="fr">Français</a><a href="#/maths" data-sp="ma">Mathématiques</a><a href="#/orient" data-sp="or">Orientation</a><a href="#/quiz" data-sp="ou">Quiz & outils</a>
   </nav>
   <div class="clock" id="clock"></div>
  </div>
@@ -33,6 +31,7 @@ f.onsubmit=function(e){e.preventDefault();h(i.value).then(function(v){if(v===H){
   <span class="cd"><span class="dot" style="background:#e57373"></span>Français écrit (15 juin 2027, 8 h) : <b id="cd-fr"></b></span>
   <span class="cd"><span class="dot" style="background:#64b5f6"></span>Maths – épreuve anticipée (21 juin 2027, 8 h) : <b id="cd-ma"></b></span>
  </div></div>
+ <nav id="subnav" style="display:none"></nav>
 </header>
 <main id="app"></main>
 <footer>Site de révision pour l’élève de première générale · Épreuves anticipées de français et de mathématiques · session 2027<br>Sujets officiels : ministère de l’Éducation nationale. Cours, activités et corrigés guidés rédigés pour ce site.</footer>
@@ -44,6 +43,8 @@ f.onsubmit=function(e){e.preventDefault();h(i.value).then(function(v){if(v===H){
 <script src="data/maths.js"></script>
 <script src="data/bac_maths.js"></script>
 <script src="data/bac_maths_spe.js"></script>
+<script src="data/methodes_ex.js"></script>
+<script src="data/orientation.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>
