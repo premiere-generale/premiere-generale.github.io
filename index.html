@@ -6,13 +6,14 @@
 <title>RAFA Z. – Your game. Your rules. Your future.</title>
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
-<link rel="stylesheet" href="assets/style.css?v=8">
+<link rel="stylesheet" href="assets/style.css?v=9">
+<link rel="stylesheet" href="assets/pc.css?v=1">
 <script>
 (function(){var H='55156ddf5abddfe04ef98c3ac065d537986ca4dc1358c2bccc337ebbd84e0798',K='pg_gate';
 function h(c){return crypto.subtle.digest('SHA-256',new TextEncoder().encode('premiere-acces|'+String(c).trim().toLowerCase())).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')})}
 try{if(localStorage.getItem(K)===H){document.documentElement.classList.remove('locked');return}}catch(e){}
 document.addEventListener('DOMContentLoaded',function(){var g=document.createElement('div');g.id='gate';
-g.innerHTML='<form><div style="font-size:44px">📚</div><h1 style="margin:.2em 0">RAFA Z.</h1><p style="color:#b8892b;font-style:italic;margin:0 0 6px">Your game. Your rules. Your future.</p><p style="color:#5b6575;margin:0">Bac de français, maths, langues et orientation.<br>Saisis le <b>code d’accès</b>.</p><input id="gcode" type="password" autocomplete="off" autocapitalize="off" placeholder="Code d’accès" required><button type="submit" style="width:100%;justify-content:center">Entrer</button><div class="err"></div></form>';
+g.innerHTML='<form><div style="font-size:44px">📚</div><h1 style="margin:.2em 0">RAFA Z.</h1><p style="color:#b8892b;font-style:italic;margin:0 0 6px">Your game. Your rules. Your future.</p><p style="color:#5b6575;margin:0">Bac de français, maths, physique-chimie, langues et orientation.<br>Saisis le <b>code d’accès</b>.</p><input id="gcode" type="password" autocomplete="off" autocapitalize="off" placeholder="Code d’accès" required><button type="submit" style="width:100%;justify-content:center">Entrer</button><div class="err"></div></form>';
 document.body.appendChild(g);var f=g.querySelector('form'),i=g.querySelector('#gcode');i.focus();
 f.onsubmit=function(e){e.preventDefault();h(i.value).then(function(v){if(v===H){try{localStorage.setItem(K,H);localStorage.setItem('pg_code',JSON.stringify(i.value.trim()))}catch(e){}g.remove();document.documentElement.classList.remove('locked')}else{g.querySelector('.err').textContent='Code incorrect.';i.select()}})}})})();
 </script>
@@ -23,7 +24,7 @@ f.onsubmit=function(e){e.preventDefault();h(i.value).then(function(v){if(v===H){
   <a class="logo" href="#/"><span class="lname">RAFA <span>Z.</span></span><span class="slogan">Your game. Your rules. Your future.</span></a>
   <button class="burger" aria-label="Menu">☰</button>
   <nav class="main">
-   <a href="#/" data-sp="">Accueil</a><a href="#/fr" data-sp="fr">Français</a><a href="#/maths" data-sp="ma">Mathématiques</a><a href="#/orient" data-sp="or">Orientation</a><a href="#/lang" data-sp="la">Langues</a><a href="#/quiz" data-sp="ou">Quiz & outils</a>
+   <a href="#/" data-sp="">Accueil</a><a href="#/fr" data-sp="fr">Français</a><a href="#/maths" data-sp="ma">Mathématiques</a><a href="#/pc" data-sp="pc">Physique-chimie</a><a href="#/orient" data-sp="or">Orientation</a><a href="#/lang" data-sp="la">Langues</a><a href="#/quiz" data-sp="ou">Quiz & outils</a>
   </nav>
   <div class="clock" id="clock"></div>
  </div>
@@ -50,6 +51,8 @@ f.onsubmit=function(e){e.preventDefault();h(i.value).then(function(v){if(v===H){
 <script src="data/lang_es.js?v=8"></script>
 <script src="data/lang_plus.js?v=8"></script>
 <script src="data/audio_lang.js?v=8"></script>
-<script src="assets/app.js?v=8"></script>
+<script src="assets/app.js?v=9"></script>
+<script src="data/pc.js?v=1"></script>
+<script src="assets/pc.js?v=1"></script>
 </body>
 </html>
